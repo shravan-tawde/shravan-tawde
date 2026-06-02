@@ -4,7 +4,7 @@
 Email Me 👉 ✉️ **shravantawde13@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working on:** Ai project
-- 🌱 **I’m currently learning:** Java
+- 🌱 **I’m currently learning:** Java Full Stack 
 - 👯 **I’m looking to collaborate on:** Advanced Attendance Management System
 
 ## 🌐 Socials:
